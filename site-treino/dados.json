@@ -1,0 +1,666 @@
+[
+ {
+  "slug": "cantina-da-praca",
+  "nome": "Cantina da Praça",
+  "categoria": "Italiana",
+  "endereco": "Rua das Acácias, 120 - Savassi",
+  "nota": 4.2,
+  "avaliacoes": 194,
+  "entrega_min": 40,
+  "taxa_entrega": 0,
+  "horario": "Seg a sex, 11h às 15h",
+  "aberto": true,
+  "cardapio": [
+   {
+    "id": "can-1",
+    "nome": "Lasanha à bolonhesa",
+    "descricao": "Massa fresca, molho de carne e queijo gratinado.",
+    "preco": 42.9,
+    "alergenos": [
+     "gluten",
+     "lactose"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "can-2",
+    "nome": "Espaguete ao pesto",
+    "descricao": "Manjericão, castanha e parmesão.",
+    "preco": 38.5,
+    "alergenos": [
+     "gluten",
+     "lactose",
+     "castanha"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "can-3",
+    "nome": "Nhoque ao sugo",
+    "descricao": "Nhoque de batata com molho de tomate.",
+    "preco": 34.0,
+    "alergenos": [
+     "gluten"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "can-4",
+    "nome": "Tiramisù",
+    "descricao": "Café, mascarpone e cacau.",
+    "preco": 19.9,
+    "alergenos": [
+     "lactose",
+     "ovo",
+     "gluten"
+    ],
+    "disponivel": true
+   }
+  ]
+ },
+ {
+  "slug": "sabor-mineiro",
+  "nome": "Sabor Mineiro",
+  "categoria": "Brasileira",
+  "endereco": "Av. do Contorno, 455 - Funcionários",
+  "nota": 4.0,
+  "avaliacoes": 588,
+  "entrega_min": 25,
+  "taxa_entrega": 5.9,
+  "horario": "Todos os dias, 18h às 23h",
+  "aberto": true,
+  "cardapio": [
+   {
+    "id": "sab-1",
+    "nome": "Feijão tropeiro",
+    "descricao": "Feijão, farinha de mandioca, linguiça e couve.",
+    "preco": 32.9,
+    "alergenos": [],
+    "disponivel": true
+   },
+   {
+    "id": "sab-2",
+    "nome": "Frango com quiabo",
+    "descricao": "Acompanha arroz e angu.",
+    "preco": 36.5,
+    "alergenos": [],
+    "disponivel": true
+   },
+   {
+    "id": "sab-3",
+    "nome": "Pão de queijo (6 un.)",
+    "descricao": "Receita da casa.",
+    "preco": 14.0,
+    "alergenos": [
+     "lactose",
+     "ovo"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "sab-4",
+    "nome": "Doce de leite com queijo",
+    "descricao": "Sobremesa mineira.",
+    "preco": 12.5,
+    "alergenos": [
+     "lactose"
+    ],
+    "disponivel": true
+   }
+  ]
+ },
+ {
+  "slug": "sushi-kaze",
+  "nome": "Sushi Kaze",
+  "categoria": "Japonesa",
+  "endereco": "Rua Pernambuco, 88 - Savassi",
+  "nota": 4.5,
+  "avaliacoes": 559,
+  "entrega_min": 30,
+  "taxa_entrega": 0,
+  "horario": "Ter a dom, 11h às 22h",
+  "aberto": true,
+  "cardapio": [
+   {
+    "id": "sus-1",
+    "nome": "Combinado 20 peças",
+    "descricao": "Sushi e sashimi variados.",
+    "preco": 79.9,
+    "alergenos": [
+     "soja",
+     "peixe"
+    ],
+    "disponivel": false
+   },
+   {
+    "id": "sus-2",
+    "nome": "Temaki de salmão",
+    "descricao": "Salmão, arroz e cebolinha.",
+    "preco": 29.9,
+    "alergenos": [
+     "soja",
+     "peixe"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "sus-3",
+    "nome": "Guioza (6 un.)",
+    "descricao": "Recheio de porco e legumes.",
+    "preco": 24.0,
+    "alergenos": [
+     "gluten",
+     "soja"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "sus-4",
+    "nome": "Missoshiru",
+    "descricao": "Sopa de missô com tofu.",
+    "preco": 12.0,
+    "alergenos": [
+     "soja"
+    ],
+    "disponivel": true
+   }
+  ]
+ },
+ {
+  "slug": "vegano-raiz",
+  "nome": "Vegano Raiz",
+  "categoria": "Vegana",
+  "endereco": "Rua Grão Mogol, 310 - Sion",
+  "nota": 4.0,
+  "avaliacoes": 468,
+  "entrega_min": 25,
+  "taxa_entrega": 4.99,
+  "horario": "Seg a sáb, 7h às 19h",
+  "aberto": true,
+  "cardapio": [
+   {
+    "id": "veg-1",
+    "nome": "Bowl de grão-de-bico",
+    "descricao": "Quinoa, grão-de-bico, legumes assados e tahine.",
+    "preco": 34.9,
+    "alergenos": [
+     "gergelim"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "veg-2",
+    "nome": "Hambúrguer de lentilha",
+    "descricao": "Pão australiano e maionese de castanha.",
+    "preco": 31.0,
+    "alergenos": [
+     "gluten",
+     "castanha"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "veg-3",
+    "nome": "Moqueca de banana-da-terra",
+    "descricao": "",
+    "preco": 38.0,
+    "alergenos": [],
+    "disponivel": true
+   },
+   {
+    "id": "veg-4",
+    "nome": "Brownie de cacau",
+    "descricao": "Sem leite e sem ovos.",
+    "preco": 14.5,
+    "alergenos": [
+     "gluten"
+    ],
+    "disponivel": true
+   }
+  ]
+ },
+ {
+  "slug": "burguer-do-ze",
+  "nome": "Burguer do Zé",
+  "categoria": "Lanches",
+  "endereco": "Av. Afonso Pena, 1500 - Centro",
+  "nota": 4.0,
+  "avaliacoes": 474,
+  "entrega_min": 25,
+  "taxa_entrega": 7.99,
+  "horario": "Seg a sex, 11h às 15h",
+  "aberto": true,
+  "cardapio": [
+   {
+    "id": "bur-1",
+    "nome": "X-Tudo",
+    "descricao": "Pão, carne, ovo, bacon, queijo e salada.",
+    "preco": 29.9,
+    "alergenos": [
+     "gluten",
+     "lactose",
+     "ovo"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "bur-2",
+    "nome": "Cheddar duplo",
+    "descricao": "Duas carnes e cheddar cremoso.",
+    "preco": 34.9,
+    "alergenos": [
+     "gluten",
+     "lactose"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "bur-3",
+    "nome": "Batata frita",
+    "descricao": "Porção média.",
+    "preco": 16.0,
+    "alergenos": [],
+    "disponivel": true
+   },
+   {
+    "id": "bur-4",
+    "nome": "Milk-shake de morango",
+    "descricao": "500 ml.",
+    "preco": 18.0,
+    "alergenos": [
+     "lactose"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "bur-1",
+    "nome": "X-Tudo",
+    "descricao": "Pão, carne, ovo, bacon, queijo e salada.",
+    "preco": 29.9,
+    "alergenos": [
+     "gluten",
+     "lactose",
+     "ovo"
+    ],
+    "disponivel": true
+   }
+  ]
+ },
+ {
+  "slug": "tacos-el-sol",
+  "nome": "Tacos El Sol",
+  "categoria": "Mexicana",
+  "endereco": "Rua Alagoas, 72 - Savassi",
+  "nota": 4.0,
+  "avaliacoes": 268,
+  "entrega_min": 50,
+  "taxa_entrega": 7.99,
+  "horario": "Todos os dias, 18h às 23h",
+  "aberto": true,
+  "cardapio": [
+   {
+    "id": "tac-1",
+    "nome": "Tacos de carnitas (3 un.)",
+    "descricao": "Tortilha de milho, porco desfiado e coentro.",
+    "preco": 33.0,
+    "alergenos": [],
+    "disponivel": true
+   },
+   {
+    "id": "tac-2",
+    "nome": "Burrito de frango",
+    "descricao": "Arroz, feijão, frango e queijo.",
+    "preco": null,
+    "alergenos": [
+     "gluten",
+     "lactose"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "tac-3",
+    "nome": "Nachos com guacamole",
+    "descricao": "Porção para dois.",
+    "preco": 27.0,
+    "alergenos": [],
+    "disponivel": true
+   },
+   {
+    "id": "tac-4",
+    "nome": "Churros",
+    "descricao": "Com doce de leite.",
+    "preco": 15.0,
+    "alergenos": [
+     "gluten",
+     "lactose",
+     "ovo"
+    ],
+    "disponivel": true
+   }
+  ]
+ },
+ {
+  "slug": "padaria-aurora",
+  "nome": "Padaria Aurora",
+  "categoria": "Padaria",
+  "endereco": "Rua Itapeva, 15 - Santa Tereza",
+  "nota": 4.8,
+  "avaliacoes": 630,
+  "entrega_min": 45,
+  "taxa_entrega": 6.5,
+  "horario": "Ter a dom, 11h às 22h",
+  "aberto": true,
+  "cardapio": [
+   {
+    "id": "pad-1",
+    "nome": "Pão francês (10 un.)",
+    "descricao": "Saído do forno.",
+    "preco": 9.5,
+    "alergenos": [
+     "gluten"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "pad-2",
+    "nome": "Misto quente",
+    "descricao": "Presunto e muçarela.",
+    "preco": 11.0,
+    "alergenos": [
+     "gluten",
+     "lactose"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "pad-3",
+    "nome": "Bolo de cenoura (fatia)",
+    "descricao": "Com cobertura de chocolate.",
+    "preco": 8.5,
+    "alergenos": [
+     "gluten",
+     "ovo",
+     "lactose"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "pad-4",
+    "nome": "Café coado 300 ml",
+    "descricao": "Grãos do Sul de Minas.",
+    "preco": 7.0,
+    "alergenos": [],
+    "disponivel": true
+   }
+  ]
+ },
+ {
+  "slug": "pizzaria-forno-a-lenha",
+  "nome": "Pizzaria Forno a Lenha",
+  "categoria": "Pizza",
+  "endereco": "Av. Silviano Brandão, 900 - Floresta",
+  "nota": 3.9,
+  "avaliacoes": 266,
+  "entrega_min": 25,
+  "taxa_entrega": 7.99,
+  "horario": "Seg a sáb, 7h às 19h",
+  "aberto": true,
+  "cardapio": [
+   {
+    "id": "piz-1",
+    "nome": "Pizza margherita grande",
+    "descricao": "Molho de tomate, muçarela e manjericão.",
+    "preco": 59.9,
+    "alergenos": [
+     "gluten",
+     "lactose"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "piz-2",
+    "nome": "Pizza calabresa grande",
+    "descricao": "Calabresa e cebola.",
+    "preco": 56.9,
+    "alergenos": [
+     "gluten",
+     "lactose"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "piz-3",
+    "nome": "Pizza portuguesa grande",
+    "descricao": "Presunto, ovo, cebola e azeitona.",
+    "preco": 62.0,
+    "alergenos": [
+     "gluten",
+     "lactose",
+     "ovo"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "piz-4",
+    "nome": "Pizza de chocolate média",
+    "descricao": "Chocolate ao leite.",
+    "preco": 44.0,
+    "alergenos": [
+     "gluten",
+     "lactose"
+    ],
+    "disponivel": true
+   }
+  ]
+ },
+ {
+  "slug": "acai-da-serra",
+  "nome": "Açaí da Serra",
+  "categoria": "Sobremesas",
+  "endereco": "Rua do Ouro, 230 - Serra",
+  "nota": 4.8,
+  "avaliacoes": 336,
+  "entrega_min": 40,
+  "taxa_entrega": 4.99,
+  "horario": "Seg a sex, 11h às 15h",
+  "aberto": false,
+  "cardapio": [
+   {
+    "id": "aca-1",
+    "nome": "Açaí 500 ml",
+    "descricao": "Com banana e granola.",
+    "preco": 22.0,
+    "alergenos": [
+     "gluten"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "aca-2",
+    "nome": "Açaí 300 ml",
+    "descricao": "Puro.",
+    "preco": 15.0,
+    "alergenos": [],
+    "disponivel": true
+   },
+   {
+    "id": "aca-3",
+    "nome": "Creme de cupuaçu 300 ml",
+    "descricao": "Com leite condensado.",
+    "preco": 17.5,
+    "alergenos": [
+     "lactose"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "aca-4",
+    "nome": "Adicional de leite em pó",
+    "descricao": "Porção extra.",
+    "preco": 3.0,
+    "alergenos": [
+     "lactose"
+    ],
+    "disponivel": true
+   }
+  ]
+ },
+ {
+  "slug": "marmitaria-boa-mesa",
+  "nome": "Marmitaria Boa Mesa",
+  "categoria": "Marmitas",
+  "endereco": "Rua Curitiba, 640 - Centro",
+  "nota": null,
+  "avaliacoes": 0,
+  "entrega_min": 35,
+  "taxa_entrega": 7.99,
+  "horario": "Todos os dias, 18h às 23h",
+  "aberto": true,
+  "cardapio": [
+   {
+    "id": "mar-1",
+    "nome": "Marmita executiva",
+    "descricao": "Arroz, feijão, bife acebolado e salada.",
+    "preco": 24.9,
+    "alergenos": [],
+    "disponivel": true
+   },
+   {
+    "id": "mar-2",
+    "nome": "Marmita fit",
+    "descricao": "Frango grelhado, legumes e arroz integral.",
+    "preco": 27.5,
+    "alergenos": [],
+    "disponivel": true
+   },
+   {
+    "id": "mar-3",
+    "nome": "Marmita de feijoada",
+    "descricao": "Sábados e quartas.",
+    "preco": 29.9,
+    "alergenos": [],
+    "disponivel": true
+   },
+   {
+    "id": "mar-4",
+    "nome": "Suco natural 500 ml",
+    "descricao": "Laranja ou abacaxi.",
+    "preco": 9.0,
+    "alergenos": [],
+    "disponivel": true
+   }
+  ]
+ },
+ {
+  "slug": "wok-express",
+  "nome": "Wok Express",
+  "categoria": "Chinesa",
+  "endereco": "Av. Cristóvão Colombo, 400 - Savassi",
+  "nota": 4.7,
+  "avaliacoes": 225,
+  "entrega_min": 25,
+  "taxa_entrega": 7.99,
+  "horario": "Ter a dom, 11h às 22h",
+  "aberto": true,
+  "cardapio": [
+   {
+    "id": "wok-1",
+    "nome": "Yakisoba de frango",
+    "descricao": "Macarrão, legumes e frango.",
+    "preco": 36.0,
+    "alergenos": [
+     "gluten",
+     "soja"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "wok-2",
+    "nome": "Frango xadrez",
+    "descricao": "Amendoim e pimentão.",
+    "preco": 34.5,
+    "alergenos": [
+     "amendoim",
+     "soja"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "wok-3",
+    "nome": "Rolinho primavera (4 un.)",
+    "descricao": "Recheio de legumes.",
+    "preco": 16.0,
+    "alergenos": [
+     "gluten"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "wok-4",
+    "nome": "Arroz chop suey",
+    "descricao": "Porção individual.",
+    "preco": 18.0,
+    "alergenos": [
+     "soja",
+     "ovo"
+    ],
+    "disponivel": true
+   }
+  ]
+ },
+ {
+  "slug": "cafe-lume",
+  "nome": "Café Lume",
+  "categoria": "Cafeteria",
+  "endereco": "Rua Antônio de Albuquerque, 50 - Funcionários",
+  "nota": 4.5,
+  "avaliacoes": 232,
+  "entrega_min": 35,
+  "taxa_entrega": 0,
+  "horario": "Seg a sáb, 7h às 19h",
+  "aberto": true,
+  "cardapio": [
+   {
+    "id": "caf-1",
+    "nome": "Cappuccino",
+    "descricao": "Café, leite vaporizado e canela.",
+    "preco": 11.5,
+    "alergenos": [
+     "lactose"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "caf-2",
+    "nome": "Croissant de queijo",
+    "descricao": "Massa folhada.",
+    "preco": 13.0,
+    "alergenos": [
+     "gluten",
+     "lactose"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "caf-3",
+    "nome": "Torta de limão (fatia)",
+    "descricao": "Merengue tostado.",
+    "preco": 14.0,
+    "alergenos": [
+     "gluten",
+     "ovo",
+     "lactose"
+    ],
+    "disponivel": true
+   },
+   {
+    "id": "caf-4",
+    "nome": "Espresso",
+    "descricao": "Dose simples.",
+    "preco": 6.5,
+    "alergenos": [],
+    "disponivel": true
+   }
+  ]
+ }
+]

@@ -1,0 +1,62 @@
+site_name: Trainee Web - Pi Júnior
+site_description: Trainee de Web (HTTP, APIs, servidores, chatbots e raspagem de dados) da diretoria de Projetos da Pi Júnior UFMG
+repo_name: trainee-web
+repo_url: https://github.com/Pijunior-TRAINEE/trainee-web.git
+docs_dir: docs
+theme:
+  name: material
+  language: pt-BR
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+nav:
+  - Início: index.md
+  - A trilha: modulos/index.md
+  - "Etapa 1: Como a web funciona":
+      - "Redes, HTTP e APIs": modulos/modulo-01-redes-http-apis.md
+      - "Construção de sites": modulos/modulo-02-construcao-de-sites.md
+  - "Etapa 2: Servidor e chatbot":
+      - "Servidor HTTP com FastAPI": modulos/modulo-03-servidor-http.md
+      - "Chatbot de WhatsApp": modulos/modulo-04-chatbot.md
+  - "Etapa 3: Raspagem de dados":
+      - "Introdução à raspagem": modulos/modulo-05-introducao-raspagem.md
+      - "Estratégias de raspagem": modulos/modulo-06-estrategias-raspagem.md
+  - Modelo da nota: modelo-nota.md
+
+copyright: >
+  Equipe de Projetos — Pi Júnior UFMG
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/solid/book
+      link: https://pijunior-ufmg.github.io/pi-lib/
+      name: Pi-Lib (Base de Conhecimento)
+    - icon: fontawesome/solid/globe
+      link: https://www.pijunior.com.br/
+      name: Site Oficial Pi Júnior
+    - icon: fontawesome/brands/instagram
+      link: https://www.instagram.com/pijunior_/
+      name: Instagram @pijunior_
+    - icon: fontawesome/solid/envelope
+      link: mailto:projetos@pijunior.com.br
+      name: E-mail de contato

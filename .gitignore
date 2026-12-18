@@ -1,0 +1,9 @@
+site/
+__pycache__/
+.venv/
+.DS_Store
+
+# Gabarito da equipe: nunca commitar
+interno/
+.env
+*.sqlite3

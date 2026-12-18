@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador de WhatsApp</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; background: #d1d7db; }
+    .app { display: grid; grid-template-columns: 280px 1fr; height: 100vh; max-width: 1100px; margin: 0 auto; background: white; }
+    .contatos { display: flex; flex-direction: column; border-right: 1px solid #d0d7de; background: #f7f8fa; }
+    .contatos h1 { margin: 0; padding: 16px; font-size: 1rem; background: #e9edef; }
+    .contatos ul { flex: 1; margin: 0; padding: 0; list-style: none; overflow-y: auto; }
+    .contatos button.contato { width: 100%; padding: 14px 16px; text-align: left; font: inherit; background: none; border: none; border-bottom: 1px solid #e9edef; cursor: pointer; }
+    .contatos button.contato[aria-pressed="true"] { background: #e3f2fd; }
+    .contatos small { display: block; color: #555; }
+    .novo { display: flex; gap: 8px; padding: 12px; border-top: 1px solid #d0d7de; }
+    .novo input { flex: 1; min-width: 0; }
+    .conversa { display: flex; flex-direction: column; min-height: 0; background: #efeae2; }
+    .topo { padding: 12px 16px; background: #e9edef; }
+    .topo small { color: #555; }
+    .mensagens { flex: 1; display: flex; flex-direction: column; gap: 8px; padding: 16px; overflow-y: auto; }
+    .balao { max-width: 70%; padding: 8px 12px; border-radius: 8px; white-space: pre-wrap; word-break: break-word; box-shadow: 0 1px 1px rgba(0, 0, 0, .1); }
+    .balao small { display: block; margin-top: 4px; font-size: .75rem; color: #666; text-align: right; }
+    .cliente { align-self: flex-end; background: #d9fdd3; }
+    .bot { align-self: flex-start; background: white; }
+    .sistema { align-self: center; max-width: 90%; background: #fff3cd; font-size: .9rem; }
+    .envio { display: flex; gap: 8px; padding: 12px; background: #f0f2f5; }
+    .envio input { flex: 1; }
+    input, button { padding: 10px; font: inherit; border: 1px solid #c8ccd0; border-radius: 6px; }
+    button.acao { color: white; background: #00a884; border: none; cursor: pointer; }
+    .vazio { margin: auto; color: #555; }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="contatos">
+      <h1>Simulador de WhatsApp</h1>
+      <ul id="lista-contatos"></ul>
+      <form class="novo" id="form-contato">
+        <input id="novo-telefone" placeholder="+5531999990009" aria-label="Novo telefone" required>
+        <button class="acao" type="submit">Adicionar</button>
+      </form>
+    </aside>
+
+    <main class="conversa">
+      <div class="topo">
+        <strong id="titulo">Escolha um contato</strong><br>
+        <small id="destino-bot"></small>
+      </div>
+      <div class="mensagens" id="mensagens" aria-live="polite">
+        <p class="vazio">As mensagens aparecem aqui.</p>
+      </div>
+      <form class="envio" id="form-envio">
+        <input id="texto" placeholder="Digite uma mensagem" aria-label="Mensagem" autocomplete="off" disabled>
+        <button class="acao" type="submit" id="enviar" disabled>Enviar</button>
+        <button type="button" id="limpar" title="Apaga as conversas de todos os contatos">Limpar</button>
+      </form>
+    </main>
+  </div>
+
+  <script>
+    const contatosPadrao = [
+      { nome: "Cliente A", telefone: "whatsapp:+5531999990001" },
+      { nome: "Cliente B", telefone: "whatsapp:+5531999990002" },
+    ];
+    let contatos = JSON.parse(localStorage.getItem("simulador_contatos") || "null") || contatosPadrao;
+    let ativo = null;
+    let ultimoId = 0;
+    let todas = [];
+
+    const listaContatos = document.querySelector("#lista-contatos");
+    const areaMensagens = document.querySelector("#mensagens");
+    const campoTexto = document.querySelector("#texto");
+    const botaoEnviar = document.querySelector("#enviar");
+
+    function desenharContatos() {
+      listaContatos.replaceChildren(...contatos.map((contato) => {
+        const item = document.createElement("li");
+        const botao = document.createElement("button");
+        botao.className = "contato";
+        botao.type = "button";
+        botao.setAttribute("aria-pressed", String(contato.telefone === ativo));
+        botao.textContent = contato.nome;
+        const numero = document.createElement("small");
+        numero.textContent = contato.telefone;
+        botao.append(numero);
+        botao.addEventListener("click", () => selecionar(contato));
+        item.append(botao);
+        return item;
+      }));
+    }
+
+    function selecionar(contato) {
+      ativo = contato.telefone;
+      document.querySelector("#titulo").textContent = `${contato.nome} conversando com o seu bot`;
+      campoTexto.disabled = false;
+      botaoEnviar.disabled = false;
+      campoTexto.focus();
+      desenharContatos();
+      desenharMensagens();
+    }
+
+    function desenharMensagens() {
+      const daConversa = todas.filter((m) => m.telefone === ativo);
+      if (!ativo || daConversa.length === 0) {
+        const aviso = document.createElement("p");
+        aviso.className = "vazio";
+        aviso.textContent = ativo ? "Nenhuma mensagem ainda. Diga oi!" : "As mensagens aparecem aqui.";
+        areaMensagens.replaceChildren(aviso);
+        return;
+      }
+      areaMensagens.replaceChildren(...daConversa.map((m) => {
+        const balao = document.createElement("div");
+        balao.className = `balao ${m.autor}`;
+        balao.textContent = m.texto;            // textContent: o texto nunca vira HTML
+        const hora = document.createElement("small");
+        hora.textContent = m.hora;
+        balao.append(hora);
+        return balao;
+      }));
+      areaMensagens.scrollTop = areaMensagens.scrollHeight;
+    }
+
+    async function buscarNovas() {
+      try {
+        const resposta = await fetch(`/api/mensagens?depois=${ultimoId}`);
+        const dados = await resposta.json();
+        document.querySelector("#destino-bot").textContent = `Bot: ${dados.bot}`;
+        if (dados.mensagens.length > 0) {
+          todas.push(...dados.mensagens);
+          ultimoId = dados.mensagens.at(-1).id;
+          desenharMensagens();
+        }
+      } catch (erro) {
+        document.querySelector("#destino-bot").textContent = "Simulador fora do ar. Rode: python3 simulador/servidor.py";
+      }
+    }
+
+    document.querySelector("#form-envio").addEventListener("submit", async (evento) => {
+      evento.preventDefault();
+      const texto = campoTexto.value.trim();
+      if (!texto || !ativo) return;
+      campoTexto.value = "";
+      await fetch("/api/enviar", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ telefone: ativo, texto }),
+      });
+      buscarNovas();
+    });
+
+    document.querySelector("#form-contato").addEventListener("submit", (evento) => {
+      evento.preventDefault();
+      const campo = document.querySelector("#novo-telefone");
+      const numero = campo.value.trim().replace(/^whatsapp:/, "");
+      if (!/^\+\d{10,15}$/.test(numero)) {
+        alert("Use o formato +5531999990009");
+        return;
+      }
+      contatos.push({ nome: `Cliente ${contatos.length + 1}`, telefone: `whatsapp:${numero}` });
+      localStorage.setItem("simulador_contatos", JSON.stringify(contatos));
+      campo.value = "";
+      desenharContatos();
+    });
+
+    document.querySelector("#limpar").addEventListener("click", async () => {
+      await fetch("/api/limpar", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
+      todas = [];
+      ultimoId = 0;
+      desenharMensagens();
+    });
+
+    desenharContatos();
+    buscarNovas();
+    setInterval(buscarNovas, 1000);
+  </script>
+</body>
+</html>
