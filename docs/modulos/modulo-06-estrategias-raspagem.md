@@ -45,8 +45,8 @@ que você vê, mas é lento e pesado.
 
 ### Por que importa na Pi Júnior
 
-Na prática, a maioria dos sites modernos monta o conteúdo pelo JavaScript. Em projetos reais de coleta, a lição é a mesma deste
-módulo: olhar a aba **Network** antes de escrever código economiza horas, e a
+Na prática, a maioria dos sites modernos monta o conteúdo pelo JavaScript. Em projetos reais de coleta, como o
+[Pi-Delivery](https://pijunior-ufmg.github.io/pi-lib/poc/pidelivery/), a lição é a mesma deste módulo: olhar a aba **Network** antes de escrever código economiza horas, e a
 estratégia mais simples costuma ser também a mais estável.
 
 ### Como se conecta com o resto
@@ -122,6 +122,15 @@ Resultado esperado: os nomes dos pratos do Sabor Mineiro, depois de um a dois se
       `Fetch/XHR`.
     - [JavaScript](https://pijunior-ufmg.github.io/pi-lib/fundamentos/javascript/): seção 4.9, para ler o código que busca os
       dados na página.
+    - [Pi-Delivery](https://pijunior-ufmg.github.io/pi-lib/poc/pidelivery/): um projeto real com as mesmas estratégias deste módulo. Leia "A ideia central: capturar a API,
+      não o HTML", "Qual via de coleta usar" e "Primeira abordagem: leitura do DOM".
+    - [Pi-Delivery: Engenharia reversa](https://pijunior-ufmg.github.io/pi-lib/poc/pidelivery/engenharia-reversa/#4-utilizacao-mapeando-a-api): seção 4, os quatro passos
+      para mapear uma API interna pelo DevTools.
+
+!!! warning "Não confunda"
+    O **Pi Delivery** desta trilha é um site de treino que imita uma plataforma de delivery. O **Pi-Delivery** da Pi lib é o
+    coletor que a Pi Júnior construiu para uma plataforma real. As estratégias contra bloqueio da página de engenharia reversa
+    (seção 5) são para projetos com autorização e supervisão. Aqui vale a regra do módulo: se o site bloquear, **pare** e converse com a sua mentoria.
 
 ### Referências curadas
 

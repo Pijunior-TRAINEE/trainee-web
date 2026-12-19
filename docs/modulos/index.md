@@ -44,5 +44,11 @@ As etapas 2 e 3 são independentes. Se travar em uma, avance na outra e peça aj
 ## Para ir além da trilha
 
 A Pi lib tem os fundamentos de [HTML e CSS](https://pijunior-ufmg.github.io/pi-lib/fundamentos/html-css/) e
-[JavaScript](https://pijunior-ufmg.github.io/pi-lib/fundamentos/javascript/), além de um exemplo de chatbot completo, o
-[Pi Importadora](https://pijunior-ufmg.github.io/pi-lib/poc/piimportadora/). Os guias de aprofundamento em Web estão em preparação.
+[JavaScript](https://pijunior-ufmg.github.io/pi-lib/fundamentos/javascript/). Os guias de aprofundamento em Web estão em preparação.
+
+Dois projetos conceito da Pi Júnior aplicam esta trilha em escala real:
+
+| Projeto | O que mostra | Módulos |
+|---|---|---|
+| [Pi-Importadora](https://pijunior-ufmg.github.io/pi-lib/poc/piimportadora/) | Um chatbot de WhatsApp completo: webhook, resposta imediata e em segundo plano, máquina de estados e agentes de IA | 4 |
+| [Pi-Delivery](https://pijunior-ufmg.github.io/pi-lib/poc/pidelivery/) | Coleta de cardápios em uma plataforma real: mapeamento da API interna, três vias de coleta, ETL e classificação com IA | 5 e 6 |
