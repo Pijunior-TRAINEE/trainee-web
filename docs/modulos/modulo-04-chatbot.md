@@ -54,7 +54,8 @@ provedores de WhatsApp mais usados.
 ### Por que importa na Pi Júnior
 
 Chatbots de atendimento são um dos serviços mais pedidos pelos clientes da Pi Júnior. O assistente interno da empresa, o Helper,
-segue esse mesmo desenho: um webhook recebe as mensagens, e um servidor decide a resposta. E webhooks aparecem em todo lugar:
+e o projeto conceito [Pi-Importadora](https://pijunior-ufmg.github.io/pi-lib/poc/piimportadora/) seguem esse mesmo desenho: um webhook recebe as mensagens, e um
+servidor decide a resposta. E webhooks aparecem em todo lugar:
 pagamentos, GitHub, formulários e sistemas de entrega.
 
 ### Como se conecta com o resto
@@ -142,8 +143,14 @@ estiver desligado, o simulador avisa que não conseguiu falar com ele.
 ### Material de apoio na Pi lib
 
 !!! info "Conteúdo de base fica na Pi lib"
-    [Pi Importadora](https://pijunior-ufmg.github.io/pi-lib/poc/piimportadora/): um chatbot completo da Pi Júnior. Leia a seção 4,
-    sobre a arquitetura, para ver como um bot real separa o recebimento das mensagens da decisão da resposta.
+    [Pi-Importadora](https://pijunior-ufmg.github.io/pi-lib/poc/piimportadora/): um chatbot de vendas completo da Pi Júnior, sobre o mesmo formato de webhook do simulador.
+
+    - [Visão geral, "Arquitetura"](https://pijunior-ufmg.github.io/pi-lib/poc/piimportadora/#arquitetura): como um bot real separa o recebimento das mensagens da
+      decisão da resposta.
+    - [Webhook e estados, "Duas formas de responder"](https://pijunior-ufmg.github.io/pi-lib/poc/piimportadora/webhook-e-estados/#duas-formas-de-responder): resposta
+      imediata (TwiML) e resposta depois, pela API, quando a IA demora.
+    - [Webhook e estados, "Problemas comuns"](https://pijunior-ufmg.github.io/pi-lib/poc/piimportadora/webhook-e-estados/#6-problemas-comuns): o que acontece sem validar
+      quem enviou a requisição, e por que um cache em memória esquece a conversa.
 
 ### Referências curadas
 

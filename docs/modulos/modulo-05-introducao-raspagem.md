@@ -44,7 +44,7 @@ pessoais? A raspagem é o último recurso, não o primeiro.
 ### Por que importa na Pi Júnior
 
 Clientes pedem pesquisa de preços, monitoramento de concorrentes e bases de dados que não existem prontas. A Pi Júnior já fez
-projetos assim, e o cuidado com o que coletar e como coletar faz parte do serviço, tanto quanto o código.
+projetos assim, como o [Pi-Delivery](https://pijunior-ufmg.github.io/pi-lib/poc/pidelivery/), e o cuidado com o que coletar e como coletar faz parte do serviço, tanto quanto o código.
 
 ### Como se conecta com o resto
 
@@ -120,6 +120,8 @@ Resultado esperado: cinco linhas, uma por restaurante da primeira página, com n
 !!! info "Conteúdo de base fica na Pi lib"
     - [HTML e CSS](https://pijunior-ufmg.github.io/pi-lib/fundamentos/html-css/): seção 4.6, sobre seletores CSS.
     - [Chrome DevTools](https://pijunior-ufmg.github.io/pi-lib/tools/devtools/): para inspecionar o HTML e as requisições do site.
+    - [Pi-Delivery: ETL](https://pijunior-ufmg.github.io/pi-lib/poc/pidelivery/etl/): como um projeto real transforma os dados coletados em CSV limpo. Veja "Os filtros, em
+      ordem" e o problema 2, sobre filtros de texto que apagam dados válidos.
 
 ### Referências curadas
 
