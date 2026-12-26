@@ -12,11 +12,11 @@ Acesse o conteúdo formatado online: **[trainee-web](https://pijunior-trainee.gi
 
 ---
 
-## Como entregar suas atividades (Fluxo de Fork + Pull Request)
+## Como entregar
 
-Você **não** deve alterar os arquivos de `docs/`, `simulador/` e `site-treino/`. Todas as suas entregas ficam isoladas na sua pasta pessoal em `entregas/`.
+O passo a passo com prints, o modelo da nota e como é o retorno estão em [**como entregar**](https://pijunior-ufmg.github.io/pi-lib/tools/como-entregar/), na Pi lib. Primeira vez com fork e Pull Request? Faça antes o [pi-treino](https://github.com/Pijunior-TRAINEE/pi-treino).
 
-### Padrão de entregas
+### Padrão desta trilha
 
 | Item | Padrão |
 |---|---|
@@ -28,52 +28,13 @@ Você **não** deve alterar os arquivos de `docs/`, `simulador/` e `site-treino/
 
 `<seu-nome>` é `nome-sobrenome`, em minúsculas e sem acentos.
 
-### Passo a passo
+- Altere só a sua pasta em `entregas/`. Nunca mexa em `docs/`, `simulador/` e `site-treino/`.
+- Arquivos `.env` e bancos `.sqlite3` **nunca** entram no Git.
+- **Nos módulos 3 e 4, crie a nova branch a partir da anterior**, porque eles continuam o código do módulo anterior:
 
-1. **Faça um Fork** deste repositório para a sua conta pessoal do GitHub.
-2. **Clone o seu fork** e crie uma branch para o módulo que vai entregar:
-
-   ```bash
-   git clone https://github.com/<seu-usuario>/trainee-web.git
-   cd trainee-web
-   git switch -c feat/web-m01-<seu-nome>
-   ```
-
-3. **Crie a pasta do módulo** em `entregas/<seu-nome>/web/modulo-0X/`:
-
-   ```text
-   entregas/<seu-nome>/web/modulo-0X/
-   ├── docs/nota-m0X.md          # Sua nota
-   ├── src/                      # Código, quando houver
-   ├── entregaveis/              # Prints, CSVs e relatórios
-   ├── pyproject.toml            # Dependências com uv, quando houver código Python
-   └── README.md                 # Como rodar
-   ```
-
-4. **Commit e Push** seguindo Conventional Commits:
-
-   ```bash
-   git add entregas/<seu-nome>/
-   git commit -m "feat(web-m01): adiciona entrega do módulo 01"
-   git push -u origin feat/web-m01-<seu-nome>
-   ```
-
-5. **Abra um Pull Request** da sua branch para a `main` do repositório oficial da Pi Júnior, preenchendo o template de PR.
-6. **Nos módulos 3 e 4, crie a nova branch a partir da anterior**, porque eles continuam o código do módulo anterior:
-
-   ```bash
-   git switch feat/web-m02-<seu-nome>
-   git switch -c feat/web-m03-<seu-nome>
-   ```
-
-> O entregável é **criado por você**: não há arquivo pronto para baixar.
-> **Nunca crie uma pasta `.git` dentro da sua entrega** (gera um submódulo quebrado no PR).
-
-> Arquivos `.env` e bancos `.sqlite3` **nunca** entram no Git.
-
-### Como é o retorno
-
-Não há nota numérica. Quem corrige olha a **completude** da entrega e deixa **comentários** sobre pontos específicos.
+  ```bash
+  git switch -c feat/web-m03-<seu-nome> feat/web-m02-<seu-nome>
+  ```
 
 ### As duas ferramentas da trilha
 
